@@ -1,0 +1,13 @@
+# Global ignores
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Dependencies
+node_modules/
